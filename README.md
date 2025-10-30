@@ -1,4 +1,4 @@
-# Rodriguez Movies - ASP.NET Core MVC Application
+# Olwal Movies - ASP.NET Core MVC Application
 
 This is a movie management web application built with ASP.NET Core MVC as part of the CSE 325 Week 2 assignment.
 
@@ -17,7 +17,7 @@ This is a movie management web application built with ASP.NET Core MVC as part o
 - [x] Exam Details and Delete - Detail and Delete views implemented
 
 ### Additional Requirements ✅
-- [x] **App Title Change**: Changed from "Movie App" to "Rodriguez Movies"
+- [x] **App Title Change**: Changed from "Movie App" to "Olwal Movies"
 - [x] **Sample Data**: Added 3+ personal favorite movies to seed data:
   - The Shawshank Redemption (1994) - Drama
   - Inception (2010) - Sci-Fi  
